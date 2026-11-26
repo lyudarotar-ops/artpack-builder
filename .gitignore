@@ -1,0 +1,25 @@
+# Локальные секреты. Файл не попадает в git.
+.env
+.env.local
+.env.*.local
+
+# Зависимости и сборка
+node_modules/
+.next/
+out/
+
+# Данные приложения (БД, загруженные фото, собранные PDF)
+data/
+
+# Логи
+*.log
+dev.log
+
+# ОС и редакторы
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+
+# Служебное
+*.tsbuildinfo

@@ -1,0 +1,24 @@
+# Blueprint для Render.com (бесплатный план).
+# Render сам прочитает этот файл, если подключить репозиторий как Blueprint.
+# Секреты (GIGACHAT_CRED и т.п.) задаются в панели Render, не в git.
+services:
+  - type: web
+    name: artpack-builder
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 20.18.0
+      - key: GIGACHAT_SCOPE
+        value: GIGACHAT_API_PERS
+      - key: GIGACHAT_MODEL
+        value: GigaChat-2
+      - key: GIGACHAT_CA_CERT
+        value: certs/russian_trusted_root_ca.crt
+      # Секрет: вставить вручную в Settings → Environment
+      - key: GIGACHAT_CRED
+        sync: false
