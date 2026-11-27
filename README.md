@@ -1,9 +1,15 @@
 # ArtPack Builder
 
 Веб-приложение для художников: собирает выставочный пакет (BIO, Artist Statement, CV, портфолио-PDF,
-подписи к работам, технический райдер, пресс-релиз) на русском, английском и китайском языках.
+подписи к работам, технический райдер) на русском, английском и китайском языках.
 
 Учебный MVP по ТЗ `Documents/TZ-ArtPack-Builder.md` и дизайн-системе `Documents/design.md`.
+
+**Опубликованное приложение:** https://artpack-builder.onrender.com
+**Проверка доступности:** https://artpack-builder.onrender.com/api/health
+
+Документы для проверки: `docs/ACCEPTANCE.md` (приёмка, тесты, ограничения),
+`docs/REQUIREMENTS-MATRIX.md` (ТЗ → реализация), `docs/DEPLOY.md` (публикация).
 
 ---
 

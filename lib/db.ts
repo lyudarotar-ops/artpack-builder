@@ -207,6 +207,10 @@ function createSchema(db: Database.Database) {
     updated_at TEXT NOT NULL
   );
   `);
+
+  // One-time migration: the press release document was removed from the pack.
+  // Drop leftovers so old rows never reappear in exports or the editor.
+  db.prepare("DELETE FROM doc_texts WHERE type = 'press'").run();
 }
 
 export function getDb(): Database.Database {

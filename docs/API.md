@@ -93,6 +93,23 @@ TTL ссылки — 72 часа. Истёкшая ссылка → `410 «Ср�
 | POST | `/api/locale` | `{ locale: "ru"\|"en"\|"zh" }` — язык интерфейса в cookie |
 | GET | `/api/llm/status` | диагностика LLM без секретов |
 | GET | `/api/vk/status` | диагностика VK-бота и статистика логов |
+| GET | `/api/health` | health-check без авторизации (см. ниже) |
+
+### `GET /api/health`
+
+Публичный маршрут, не требует сессии, не обращается к БД и не имеет побочных эффектов.
+Удобен для мониторинга и проверки доступности на хостинге.
+
+```json
+{
+  "ok": true,
+  "name": "ArtPack Builder",
+  "version": "1.0.0",
+  "platform": "production",
+  "uptime_seconds": 128.4,
+  "now": "2026-11-27T12:00:00.000Z"
+}
+```
 
 ### `GET /api/llm/status`
 
