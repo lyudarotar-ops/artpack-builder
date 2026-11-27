@@ -6,7 +6,7 @@ import type { DocText } from '@/lib/types';
 
 type Labels = Record<string, string>;
 
-const TYPES = ['bio', 'statement', 'cv', 'work_desc', 'technical_rider', 'press'] as const;
+const TYPES = ['bio', 'statement', 'cv', 'work_desc', 'technical_rider'] as const;
 type DocType = (typeof TYPES)[number];
 
 const TYPE_LABEL: Record<DocType, string> = {
@@ -15,7 +15,6 @@ const TYPE_LABEL: Record<DocType, string> = {
   cv: 'cv',
   work_desc: 'works',
   technical_rider: 'rider',
-  press: 'press',
 };
 
 export function Editor({

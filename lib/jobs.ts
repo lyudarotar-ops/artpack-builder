@@ -7,7 +7,7 @@ import { generateProse, llmProviderName, tokensIn } from './llm';
 import { renderPackPdf } from './pdf';
 import type { DocText, Lang, Pack } from './types';
 
-const DOC_TYPES = ['bio', 'statement', 'press', 'work_desc'] as const;
+const DOC_TYPES = ['bio', 'statement', 'work_desc'] as const;
 const ALL_LANGS: Lang[] = ['ru', 'en', 'zh'];
 
 function sleep(ms: number) {

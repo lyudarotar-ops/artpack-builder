@@ -51,10 +51,10 @@ export default function LandingPage() {
           <div className="container">
             <div className="row-between" style={{ marginBottom: 24 }}>
               <h2>{t(lang, 'landing.docs.title')}</h2>
-              <span className="chip">7 documents</span>
+              <span className="chip">6 documents</span>
             </div>
             <div className="docs-list">
-              {['bio', 'statement', 'cv', 'portfolio', 'captions', 'rider', 'press'].map((key) => (
+              {['bio', 'statement', 'cv', 'portfolio', 'captions', 'rider'].map((key) => (
                 <div className="doc-item" key={key}>
                   {t(lang, `landing.docs.${key}`)}
                 </div>

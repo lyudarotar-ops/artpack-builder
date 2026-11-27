@@ -40,7 +40,7 @@ export async function POST(req: Request, { params }: { params: { id: string } })
 
     let draft = '';
     if (type === 'work_desc') draft = buildWorkDraft(style, lang, map, ctx);
-    else if (type === 'bio' || type === 'statement' || type === 'press') draft = buildProseDraft(type, style, lang, map);
+    else if (type === 'bio' || type === 'statement') draft = buildProseDraft(type, style, lang, map);
     else return fail(400, 'Неизвестный тип документа');
 
     let text = draft;

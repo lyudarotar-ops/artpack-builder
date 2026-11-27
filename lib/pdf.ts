@@ -400,10 +400,6 @@ async function renderLanguage(
   drawSectionTitle(b, HEADINGS.technical_rider[lang]);
   drawParagraphs(b, docContent(docs, 'technical_rider', lang), { size: 10, lineHeight: 15 });
 
-  addPage(b, HEADINGS.press[lang]);
-  drawSectionTitle(b, HEADINGS.press[lang]);
-  drawParagraphs(b, docContent(docs, 'press', lang), { size: 10.5, lineHeight: 16 });
-
   return b.pages.length;
 }
 

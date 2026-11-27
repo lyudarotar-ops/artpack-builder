@@ -23,7 +23,6 @@ export default function EditorPage({ params }: { params: { id: string } }) {
     cv: t(lang, 'editor.cv'),
     works: t(lang, 'editor.works'),
     rider: t(lang, 'editor.rider'),
-    press: t(lang, 'editor.press'),
     livelier: t(lang, 'editor.livelier'),
     shorter: t(lang, 'editor.shorter'),
     formal: t(lang, 'editor.formal'),
